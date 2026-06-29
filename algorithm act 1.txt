@@ -1,0 +1,23 @@
+Start the program.
+Get the first number from the user (num1).
+Get the second number from the user (num2).
+Add num1 and num2 together, and store the result in sum.
+Display the value of sum to the user.
+End the program.
+
+activity 2.
+Start the program.
+Get the first quiz score from the user (score1).
+Get the second quiz score from the user (score2).
+Get the third quiz score from the user (score3).
+Add all three scores together and divide by 3 to find the average.
+Display the calculated average.
+End the program.
+
+activity 3.
+Start the program.
+Get a number from the user (number).
+Check if the number MOD 2 is equal to 0.
+If true (Yes), display the output "Even".
+If false (No), display the output "Odd".
+End the program.
